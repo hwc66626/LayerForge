@@ -1,0 +1,15 @@
+{
+    "key.categories.layerforge": "LayerForge Multi-Layer Space",
+    "key.layerforge.open_menu": "Open Space Manager",
+    "key.layerforge.toggle_selection": "Toggle Selection Mode",
+    "key.layerforge.toggle_glue": "Toggle Glue Mode",
+    "key.layerforge.finish_glue": "Finish Current Glue Group",
+    "key.layerforge.next_layer": "Next Layer",
+    "key.layerforge.prev_layer": "Previous Layer",
+    "key.layerforge.clear_selection": "Clear Selection",
+    "key.layerforge.toggle_flight": "Toggle Flight (Non-Base Layer)",
+    "key.layerforge.toggle_lock": "Lock/Unlock Current Layer",
+    "key.layerforge.toggle_region_edit": "Toggle Region Edit Mode",
+    "block.layerforge.dimensional_conveyor": "Dimensional Conveyor",
+    "block.layerforge.dimensional_conveyor.tooltip": "Conveyor belt that can transport items across layers. Place in shared regions for cross-dimension transfer. Shift+Right-click to rotate."
+}

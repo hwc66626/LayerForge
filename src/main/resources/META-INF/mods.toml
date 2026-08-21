@@ -1,0 +1,49 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+issueTrackerURL="https://github.com/layerforge/layerforge/issues"
+
+[[mods]]
+modId="layerforge"
+version="1.2.1"
+displayName="LayerForge"
+authors="LayerForge Team"
+description='''
+LayerForge - 多层空间辅助模组
+
+解决红石电路设计中方块位置挤占问题：
+- 创建多层空间系统，基于独立维度实现真正的多层叠加
+- 设置共享方块区域，支持层间指定共享（如4号层→8号层）
+- 快捷键驱动的坐标选择（G键切换选择模式）
+- 胶水绑定机制，类似机械动力的胶水（B键切换胶水模式）
+- 空间管理器界面：可视化层间共享矩阵、批量操作、最小化模式（K键打开）
+- 非基础层自动启用飞行，兼容其他飞行模组
+- 层间指定共享：可指定源层和目标层，不限于从第一层共享
+- 维度传送带：可跨层传送物品的传送带方块，放置在共享区域内自动传送
+- 共享区域可视化：选择模式下可直观看到共享空间范围
+- 选择模式左键取消：可在选择模式下左键取消部分区域
+
+快捷键:
+K - 打开空间管理器
+G - 切换坐标选择模式（左键设点1，右键设点2）
+B - 切换胶水绑定模式（左键添加，右键移除）
+V - 完成当前胶水组
+[ / ] - 切换层
+N - 清除选择
+P - 切换飞行（非基础层）
+J - 锁定/解锁当前层
+'''
+
+[[dependencies.layerforge]]
+    modId="forge"
+    mandatory=true
+    versionRange="[47,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.layerforge]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.20.1,1.21)"
+    ordering="NONE"
+    side="BOTH"

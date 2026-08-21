@@ -1,0 +1,12 @@
+{
+  "variants": {
+    "facing=north,enabled=true": { "model": "layerforge:block/dimensional_conveyor" },
+    "facing=south,enabled=true": { "model": "layerforge:block/dimensional_conveyor", "y": 180 },
+    "facing=east,enabled=true": { "model": "layerforge:block/dimensional_conveyor", "y": 90 },
+    "facing=west,enabled=true": { "model": "layerforge:block/dimensional_conveyor", "y": 270 },
+    "facing=north,enabled=false": { "model": "layerforge:block/dimensional_conveyor" },
+    "facing=south,enabled=false": { "model": "layerforge:block/dimensional_conveyor", "y": 180 },
+    "facing=east,enabled=false": { "model": "layerforge:block/dimensional_conveyor", "y": 90 },
+    "facing=west,enabled=false": { "model": "layerforge:block/dimensional_conveyor", "y": 270 }
+  }
+}

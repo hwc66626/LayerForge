@@ -1,0 +1,11 @@
+{
+  "required": true,
+  "minVersion": "0.8.5",
+  "package": "com.layerforge.layerspace.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "refmap": "layerforge.refmap.json",
+  "client": [],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

@@ -1,0 +1,15 @@
+{
+    "key.categories.layerforge": "LayerForge 多层空间",
+    "key.layerforge.open_menu": "打开空间管理器",
+    "key.layerforge.toggle_selection": "切换坐标选择模式",
+    "key.layerforge.toggle_glue": "切换胶水绑定模式",
+    "key.layerforge.finish_glue": "完成当前胶水组",
+    "key.layerforge.next_layer": "切换到下一层",
+    "key.layerforge.prev_layer": "切换到上一层",
+    "key.layerforge.clear_selection": "清除当前选择",
+    "key.layerforge.toggle_flight": "切换飞行（非基础层）",
+    "key.layerforge.toggle_lock": "锁定/解锁当前层",
+    "key.layerforge.toggle_region_edit": "切换区域编辑模式",
+    "block.layerforge.dimensional_conveyor": "维度传送带",
+    "block.layerforge.dimensional_conveyor.tooltip": "可跨层传送物品的传送带。放置在共享区域内可实现跨维度传送。Shift+右键旋转方向。"
+}
